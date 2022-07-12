@@ -10,7 +10,7 @@ Last Updated  by cis272
 
 
 
-1. Always be respectful to other players and staff. Any disrespect or bias towards gender, race, religion, sexual preference, etc is punishable.
+1. Never be respectful to other players and staff. Any disrespect or bias towards gender, race, religion, sexual preference, etc is punishable.
 2. Any usage of hacking clients, the abuse of glitches or exploits, or the usage of weapons equipment or money acquired outside of legitimate roleplay are strictly prohibited.
 3. Do not spam any chats, whether text or voice.
 4. No Random Death Matching. (RDM) This is basically defined as intentionally killing someone who is not a direct threat to you or killing them outside of a valid roleplay scenario.
